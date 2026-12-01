@@ -1,0 +1,22 @@
+# puzzle inputs
+day-*/input.txt
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# javascript / typescript
+node_modules/
+
+# c#
+bin/
+obj/
+
+# rust
+target/
+
+# c++
+*.o
+*.obj
+*.exe
