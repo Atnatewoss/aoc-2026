@@ -1,8 +1,7 @@
-
 from pathlib import Path
 
 # Read the input file
-text_input = Path(__file__).parent / "input.txt"
+text_input = Path(__file__).parent.parent / "input.txt"
 list_id = text_input.read_text().splitlines()
 
 # Count the occurrences of each ID

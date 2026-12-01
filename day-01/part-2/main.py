@@ -1,28 +1,29 @@
-
 from pathlib import Path
 
-input_path = Path(__file__).parent/"input.txt"
-list_ids = input_path.read_text().splitlines()
+# Read the input file
+text_input = Path(__file__).parent.parent / "input.txt"
+list_id = text_input.read_text().splitlines()
 
-# print(list_ids)
+# Count the occurrences of each ID
+match_pair = {}
 
-match_ids = {}
-
-# count the number of occurences for the ids
-for id in list_ids:
-    if id in match_ids:
-        match_ids[id] += 1
+for id in list_id:
+    if id in match_pair:
+        match_pair[id] += 1
     else:
-        match_ids[id] = 1
+        match_pair[id] = 1
 
-new_list = sorted(
-    match_ids.items(),
+# Find the three least frequent IDs
+bottom_three = sorted(
+    match_pair.items(),
     key=lambda pair: pair[1]
-    )[:3]
+)[:3]
 
+# Multiply the three IDs
+result = 1
 
-mul = 1;
-for ids in new_list:
-    mul *= int(ids[0]);
+for id, count in bottom_three:
+    print(f"ID: {id}, Frequency: {count}")
+    result *= int(id)
 
-print(mul)
+print(f"\nResult: {result}")
