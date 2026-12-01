@@ -1,5 +1,6 @@
 # puzzle inputs
 day-*/input.txt
+day-*/**/input.txt
 
 # python
 __pycache__/
