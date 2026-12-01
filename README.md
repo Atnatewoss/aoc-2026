@@ -3,11 +3,11 @@ starts normal, gets more unhinged every day.
 
 ## progress
 
-⭐ 0 / 24
+⭐ 2 / 24
 
 | Day | Language | Part 1 | Part 2 |
 |-----|----------|--------|--------|
-| 01  | Python   | ⬜     | 🔒     |
+| 01  | Python   | ✅     | ✅     |
 | 02  | Python   | ⬜     | 🔒     |
 | 03  | JavaScript | ⬜   | 🔒     |
 | 04  | JavaScript | ⬜   | 🔒     |
